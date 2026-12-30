@@ -1,0 +1,28 @@
+CathPro_SKU,Application_Sector,International_Standard,Finished_Gross_Weight_kg,Crate_Packing_LE_1500kg,CathPro_Supply_Role,Compliance_Notes
+ZHS-23,Marine Hull & Rudder Weld-On,MIL-DTL-18001L / ASTM B418 Type II Zinc,10.5,120 pcs per plywood crate,Manufacturer,10-48h to 151 China Repair Yards + 20GP FCL
+ZHS-42,Heavy Stern Skeg & Bilge Keel Weld-On,MIL-DTL-18001L / ASTM B418 Zinc,19.1,70 pcs per plywood crate,Manufacturer,EN 10204 3.1 Spark OES Per Heat
+ZHC-23,Bow Thruster & Fin-Stabilizer Countersunk Bolt-On,ASTM B418 Type II Zero-Cadmium Zinc,9.7,130 pcs per plywood crate,Manufacturer,Vibration-Proof Flush Bolt-On
+ZHC-42-II,Pod Propulsor & 25Cr Duplex / 690 MPa Hub Bolt-On,ASTM B418 Type II Zero-Cadmium Zinc,19.0,70 pcs per plywood crate,Manufacturer,-1.03V Ag/AgCl Hydrogen-Embrittlement Safe
+ZN14-UBOLT,No-Hot-Work Tanker Ballast Bulb-Flat Clamp,ASTM B418 Type II Zero-Cadmium Zinc,14.5,90 sets per plywood crate,Manufacturer,Zero Spark Energy Drop-Height Safe
+AL4-012,Sea-Chest Strainer & Box-Cooler Disc,IMO IHM Zero-Cadmium HYAL Al-Zn-In,4.4,250 pcs per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+AL14-011,Flush Ferry Barge & Polar Recessed Hull,IMO IHM Zero-Cadmium HYAL Al-Zn-In,15.6,85 pcs per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+AL23-011,5-Year Drydock Bulker & Container Hull,IMO IHM Zero-Cadmium HYAL Al-Zn-In,25.4,55 pcs per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+AL33-011,5-to-15-Year VLCC ULCS FSRU & Powership Hull,IMO IHM Zero-Cadmium HYAL Al-Zn-In,37.5,36 pcs per plywood crate,Manufacturer,1/2 1/3 1/4 Sectioning Verified
+CP-AF-21,Seawater Ballast Tank Long-Bar Standoff,IMO IHM Zero-Cadmium HYAL Al-Zn-In,23.4,58 pcs per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+CP-AS-65,Port Sheet-Pile Pan Recess & Cable J-Tube,DNV-RP-B401 / EN 12496 HYAL Al-Zn-In,72.5,18 pcs per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+CP-AS-127,20-Year Offshore Jacket & Subsea ILT/SSIV Cage,DNV-RP-B401 HYAL Al-Zn-In,141.5,10 pcs per plywood crate,Manufacturer,4 degC Deepwater Verified
+CP-AS-130,25-Year Offshore Wind Monopile & LNG Jetty Pile,DNV-RP-B401 / EN 12496 HYAL Al-Zn-In,144.0,10 pcs per plywood crate,Manufacturer,2000 Ah/kg Seawater Design Capacity
+CP-AS-183,25-Year Deepwater Jacket & FPSO Turret Balcony,DNV-RP-B401 HYAL Al-Zn-In,204.0,7 pcs per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+CP-AS-245,30-Year Offshore Substation (OSS) & Mudmat,DNV-RP-B401 HYAL Al-Zn-In,272.0,5 pcs per plywood crate,Manufacturer,1500 Ah/kg Seabed Mud Design Capacity
+CP-AS-260,30-35 Year North Sea Wind & Tidal Foundation,DNV-RP-B401 HYAL Al-Zn-In,285.0,5 pcs per plywood crate,Manufacturer,Heavy Tubular Standoff Core
+CP-AS-311,35-Year 2 GW HVDC Converter Jacket Main Legs,DNV-RP-B401 / EN 12496 HYAL Al-Zn-In,345.0,4 pcs per plywood crate,Manufacturer,Maximum Mass Long-Life Standoff
+CP-AB-42,6-to-12-Inch Subsea Flowline Tapered Bracelet,DNV-RP-F103 / ISO 15589-2 HYAL,46.5,30 sets per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+CP-AB-64,12-to-18-Inch Subsea Tie-Back Bracelet,DNV-RP-F103 / ISO 15589-2 HYAL,71.0,20 sets per plywood crate,Manufacturer,DNV TAS0000505 Covers HYAL Alloy Material Only
+CP-AB-85,18-to-26-Inch Gas / CO2 Trunkline Bracelet,DNV-RP-F103 / ISO 15589-2 HYAL,92.0,15 sets per plywood crate,Manufacturer,Table 10-6 Thermal Derating Ready
+CP-AB-88,20-to-30-Inch Concrete-Slot Subsea Bracelet,DNV-RP-F103 / ISO 15589-2 HYAL,97.5,15 sets per plywood crate,Manufacturer,Square Concrete-Coat Flush Profile
+CP-AB-145,30-to-48-Inch Concrete-Coated Export Trunkline,DNV-RP-F103 / ISO 15589-2 HYAL,161.0,9 sets per plywood crate,Manufacturer,Finished Gross Weight Only
+MG9D-PACK,City-Gas Riser & Distribution Prepackaged Bag,ASTM B843 AZ63B / M1C Magnesium,12.5,100 bags per export skid,Manufacturer,US Orders Strictly FOB Qingdao / EXW Jiaozuo + AD/CVD Importer
+MG17D-PACK,Utility Pipeline Standard Prepackaged Bag,ASTM B843 AZ63B / M1C Magnesium,21.8,60 bags per export skid,Manufacturer,US Orders Strictly FOB Qingdao / EXW Jiaozuo + AD/CVD Importer
+MG32D-PACK,30-Year Trunkline & UST Bed Prepackaged Bag,ASTM B843 AZ63B / M1C Magnesium,33.4,40 bags per export skid,Manufacturer,US Orders Strictly FOB Qingdao / EXW Jiaozuo + AD/CVD Importer
+ZR-SUP-II,High-Fault-Current HV Corridor Continuous Ribbon,ASTM B418 Type II Zero-Cadmium Zinc,3.70,Coils in crates <= 1500 kg,Manufacturer,Gross Mass Stated in kg per meter
+ZR-158127,PCCP Concrete Water Main & Valve Touch-Mat Ribbon,ASTM B418 Type II Zero-Cadmium Zinc,1.20,Coils in crates <= 1500 kg,Manufacturer,Hydrogen-Safe Prestressing-Wire Protection
